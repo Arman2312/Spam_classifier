@@ -1,94 +1,128 @@
-# News Text Classifier
+# 📩 Spam Message Classifier
 
-A Machine Learning based News Text Classification project built using Python and Scikit-Learn.
+A simple Machine Learning project that detects whether a message is **Spam** or **Safe (Ham)** using **Python** and **Scikit-learn**.
 
-The model classifies news articles into different categories such as:
+This project uses **Natural Language Processing (NLP)** techniques to convert text into numerical data and classify messages with high accuracy.
 
-- World
-- Sports
-- Business
-- Sci/Tech
+---
 
-## Features
+## 🚀 Features
 
-- Text preprocessing using CountVectorizer
-- Classification using Logistic Regression
-- Predict category for custom user input
-- Calculate model accuracy using a separate script
-- Uses a virtual environment for dependency management
+* Detects Spam and Safe messages
+* Text preprocessing using `CountVectorizer`
+* Machine Learning model using `LogisticRegression`
+* User input prediction system
+* Model saving using `Joblib`
+* Accuracy testing support
+* Beginner-friendly project
 
-## Project Structure
+---
 
-news-classifier/
+## 🛠️ Technologies Used
+
+* Python
+* Pandas
+* Scikit-learn
+* Joblib
+
+---
+
+## 📂 Project Structure
+
+```bash
+Spam-Classifier/
 │
-├── train.py
-├── predict.py
-├── accuracy.py
-├── train.csv
-├── test.csv
-├── model.pkl
-├── vectorizer.pkl
-├── requirements.txt
+├── train.py            # Train the machine learning model
+├── predict.py          # Predict whether message is spam or safe
+├── accuracy.py         # Check model accuracy
+├── model.pkl           # Saved trained model
+├── vectorizer.pkl      # Saved CountVectorizer
+├── requirements.txt    # Required libraries
 └── README.md
+```
 
-## Dataset
+---
 
-Dataset used: AG News Classification Dataset
+## 📊 Dataset Used
 
-Download Dataset:
-https://www.kaggle.com/datasets/amananandrai/ag-news-classification-dataset
+This project uses the dataset from Kaggle:
 
-Place the following files in the project folder:
+🔗 https://www.kaggle.com/datasets/amananandrai/ag-news-classification-dataset
 
-- train.csv
-- test.csv
+> Dataset files are not included in this repository.
 
-## Installation
+---
 
-Create virtual environment:
+## ⚙️ Installation
 
-python -m venv .venv
+Clone the repository:
 
-Activate virtual environment:
+```bash
+git clone https://github.com/your-username/spam-classifier.git
+cd spam-classifier
+```
 
-Windows:
-.venv\Scripts\activate
+Install required libraries:
 
-Install dependencies:
-
+```bash
 pip install -r requirements.txt
+```
 
-## Train the model
+---
 
+## ▶️ Train the Model
+
+```bash
 python train.py
+```
 
-## Check accuracy
+---
 
-python accuracy.py
+## 🔍 Predict a Message
 
-## Make predictions
+Run:
 
+```bash
 python predict.py
+```
 
 Example:
 
-Enter a sentence:
-India wins cricket world cup final
+Enter a sentence: Congratulations! You won a free iPhone
 
 Output:
-Sports
 
-## Model Used
+Result: Spam
 
-- CountVectorizer
-- Logistic Regression
 
-## Accuracy
+---
 
-Current model accuracy:
+## 📈 Model Accuracy
 
-98.07%
+The Logistic Regression model achieved an accuracy of **98.07%** on the test dataset.
 
-## Author
+Model Accuracy: 98.07%
 
-Arman Kaur
+---
+
+## 🧠 Machine Learning Workflow
+
+1. Load dataset
+2. Convert text into numerical vectors
+3. Train Logistic Regression model
+4. Save trained model and vectorizer
+5. Predict whether a message is Spam or Safe
+
+---
+
+## 📌 Note
+
+* `.venv` folder is excluded from the repository.
+* Dataset files are excluded from the repository.
+* The model only classifies messages as **Spam** or **Safe**.
+
+---
+
+## 👨‍💻 Author
+
+Developed by Arman Kaur
